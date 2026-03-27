@@ -77,8 +77,8 @@
 
 ## 📫 Connect With Me
 
-* 💼 Li[nkedIn: ](https://github.com/your-username)[*(Add your link here)*](https://github.com/your-username)
-* 💻 GitHub: [https://github.com/your-username](https://github.com/your-username)
+* 💼 LinkedIn: (https://www.linkedin.com/in/vishnupriyanj302/)
+* 💻 GitHub: (https://github.com/VishnupriyanJ302)
 
 ---
 
